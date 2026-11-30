@@ -86,7 +86,7 @@
     "4528557143": 1,
     "4528196217": 1,
     "4622461278": 1,
-    "4625739962": 1,
+    "4625739962": 2,
     "4622147344": 1,
     "4626440627": 2,
     "4626452478": 2,
@@ -95,22 +95,44 @@
     "4626442807": 2,
     "4626454008": 2,
     "4626454298": 2,
-    "4626443765": 2
+    "4626443765": 2,
+    "4626515413": 1,
+    "4626526766": 1,
+    "4622426203": 1,
+    "4626516847": 1,
+    "4622395799": 1,
+    "4626462895": 1,
+    "4622139617": 1,
+    "4627038846": 1,
+    "4622451524": 1,
+    "4627039452": 1,
+    "4622393781": 1
   },
   "used_images": {
     "8886237954": "4622461278",
     "8928196438": "4625739962",
-    "8898155642": "4622147344"
+    "8898155642": "4622147344",
+    "8982597875": "4626515413",
+    "8928196442": "4625739962",
+    "8934824146": "4626526766",
+    "8948522443": "4622426203",
+    "8934826652": "4626516847",
+    "8900316990": "4622395799",
+    "8982615137": "4626462895",
+    "8945437091": "4622139617",
+    "8938745302": "4627038846",
+    "8948466665": "4622451524",
+    "8938750486": "4627039452",
+    "8948076255": "4622393781"
   },
   "new_queue": [
-    "4625739962",
-    "4622426203",
-    "4622451524",
-    "4622395799",
-    "4622393781",
-    "4622234708",
-    "4622139617",
-    "4620697069"
+    "4626515929",
+    "4626526460",
+    "4626527408",
+    "4626473126",
+    "4627038238",
+    "4627040114",
+    "4622234708"
   ],
   "known_listing_ids": [
     "4527817975",
@@ -237,22 +259,34 @@
     "4622461278",
     "4625739962",
     "4626440627",
+    "4626442807",
+    "4626443765",
     "4626452478",
     "4626453016",
     "4626453384",
-    "4626442807",
     "4626454008",
     "4626454298",
-    "4626443765"
+    "4626462895",
+    "4626473126",
+    "4626515413",
+    "4626515929",
+    "4626516847",
+    "4626526460",
+    "4626526766",
+    "4626527408",
+    "4627038238",
+    "4627038846",
+    "4627039452",
+    "4627040114"
   ],
-  "scheduled_through": "2026-12-03",
+  "scheduled_through": "2026-12-07",
   "slots_pt": [
     "08:00",
     "14:00",
     "19:00"
   ],
   "pending_csv": null,
-  "last_upload_run": "2026-11-26",
+  "last_upload_run": "2026-11-30",
   "last_shopping_check": "2026-11-30",
   "boards": [
     "Animated Video Invitations",
@@ -265,5 +299,5 @@
     "Neon Glow Party Ideas",
     "Kids Birthday Games"
   ],
-  "last_run_note": "2026-11-26: uploaded 3 pins for Dec 3 (gaming boy mobile 4622461278 8am, NEW woodland baby shower 4625739962 2pm, pink gaming girl mobile 4622147344 7pm). Pinterest said upload successful. 4625739962 stays in new_queue for its 2nd pin (scene photo). Rest of new_queue are all gaming listings: alternate them with other themes. 4620697069 still not in shop. | 2026-11-26 later: uploaded 16 Winter Onederland colorway image pins (2 per listing, 8 listings 46264xxxxx) on extra slots: 8 today 3:30-9:30 PM PT, 8 at 11 AM / 4:30 PM PT Nov 27-Dec 1. Regular 8/2/7 slots untouched."
+  "last_run_note": "2026-11-30: 12 new Monster Truck listings found (ages 2-7, 5x7 + mobile). Uploaded 12 pins Dec 4-7 alternating 6 MT (one per age, main photo) with woodland 2nd pin (forest scene) + 5 gaming. Pinterest said upload successful. new_queue now: 6 remaining MT listings (one pin each still owed, then 2nd scene pins) + gaming boy 5x7 4622234708; alternate MT with other themes. 4620697069 dropped (not in shop)."
 }
