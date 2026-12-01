@@ -68,3 +68,12 @@ For every created pin that is live: open the pin, "More actions" (find the real 
 the Allow comments toggle) > Edit Pin > More options, switch "Show shopping recommendations" off (#stelaSwitch, or #ShoppingRecSwitch in the
 older dialog), Save. Read-only status: PinResource field shopping_rec_disabled. Check every created pin each day, not just new ones
 (some flip back on). Never repin or duplicate a pin.
+
+## Video / animated pins (hand-uploaded) tracking
+- Added Dec 1 2026 at the owner's request. Whenever a chat finishes video/animated pin files for him to upload
+  (e.g. the numbered files in Claude Content Review or Animated Pin Clips folders), it adds one entry per file to
+  automation/video_pins.json without being asked: {"file": "<numbered file name>", "listing_id": "<Etsy id>",
+  "title": "<planned pin title, if known>", "folder": "<Mac folder>", "added": "YYYY-MM-DD", "status": "waiting"}.
+  Commit and push to main.
+- The 3x-daily "Pinterest shopping switch-off" task matches live pins to these entries (Etsy link + title), sets
+  "status": "live" and "pin_id", and messages the owner once about any entry still not live 3 days after "added".
