@@ -106,7 +106,16 @@
     "4627038846": 1,
     "4622451524": 1,
     "4627039452": 1,
-    "4622393781": 1
+    "4622393781": 1,
+    "4630343536": 1,
+    "4626526460": 1,
+    "4629406819": 1,
+    "4622234708": 1,
+    "4630344828": 1,
+    "4626527408": 1,
+    "4630331619": 1,
+    "4626473126": 1,
+    "4630112949": 1
   },
   "used_images": {
     "8886237954": "4622461278",
@@ -123,16 +132,32 @@
     "8938745302": "4627038846",
     "8948466665": "4622451524",
     "8938750486": "4627039452",
-    "8948076255": "4622393781"
+    "8948076255": "4622393781",
+    "9022298787": "4630343536",
+    "9022280667": "4626526460",
+    "8968393826": "4629406819",
+    "8969506680": "4622234708",
+    "8974512538": "4630344828",
+    "8934829446": "4626527408",
+    "9016168871": "4630331619",
+    "9022296163": "4626473126",
+    "9016206861": "4630112949"
   },
   "new_queue": [
     "4626515929",
-    "4626526460",
-    "4626527408",
-    "4626473126",
     "4627038238",
     "4627040114",
-    "4622234708"
+    "4630334247",
+    "4630344324",
+    "4630341984",
+    "4630329863",
+    "4630329075",
+    "4630125068",
+    "4630124066",
+    "4630121984",
+    "4629408579",
+    "4629417402",
+    "4629404755"
   ],
   "known_listing_ids": [
     "4527817975",
@@ -277,16 +302,32 @@
     "4627038238",
     "4627038846",
     "4627039452",
-    "4627040114"
+    "4627040114",
+    "4630334247",
+    "4630344828",
+    "4630344324",
+    "4630343536",
+    "4630331619",
+    "4630341984",
+    "4630329863",
+    "4630329075",
+    "4630125068",
+    "4630124066",
+    "4630112949",
+    "4630121984",
+    "4629408579",
+    "4629417402",
+    "4629406819",
+    "4629404755"
   ],
-  "scheduled_through": "2026-12-07",
+  "scheduled_through": "2026-12-10",
   "slots_pt": [
     "08:00",
     "14:00",
     "19:00"
   ],
   "pending_csv": null,
-  "last_upload_run": "2026-11-30",
+  "last_upload_run": "2026-12-03",
   "last_shopping_check": "2026-12-03",
   "boards": [
     "Animated Video Invitations",
@@ -299,7 +340,7 @@
     "Neon Glow Party Ideas",
     "Kids Birthday Games"
   ],
-  "last_run_note": "2026-11-30: 12 new Monster Truck listings found (ages 2-7, 5x7 + mobile). Uploaded 12 pins Dec 4-7 alternating 6 MT (one per age, main photo) with woodland 2nd pin (forest scene) + 5 gaming. Pinterest said upload successful. new_queue now: 6 remaining MT listings (one pin each still owed, then 2nd scene pins) + gaming boy 5x7 4622234708; alternate MT with other themes. 4620697069 dropped (not in shop).",
+  "last_run_note": "2026-12-03: 16 new Glitter Squishy girl listings found (pink + rainbow, ages 5-8, mobile+5x7 and 5x7). Uploaded 9 pins Dec 8-10 (5 new squishy main photos alternating with MT 3rd/4th/5th + gaming boy 5x7). Pinterest said upload successful. new_queue: MT 2nd mobile 4626515929, 6th 4627038238, 7th 4627040114 (main photo still owed) + 11 glitter squishy listings; alternate squishy with other themes.",
   "health_flags_reported": [
     "1095289571913303509",
     "1095289571909083118",
