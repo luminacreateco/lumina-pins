@@ -1,4 +1,117 @@
 {
   "note": "Video/animated pins the owner uploads by hand in the Pinterest pin builder. The chat that makes the pin files adds one entry per file here when they're ready to upload. The 3x-daily shopping check marks them live (pin_id) and flags any still not live 3 days after 'added'.",
-  "pins": []
+  "pins": [
+    {
+      "file": "1-squishy-party-talking-pinterest.mp4",
+      "listing_id": "4576488825",
+      "title": "Talking Squishy Birthday Invite",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "2-squishy-party-invite-reveal-pinterest.mp4",
+      "listing_id": "4576488825",
+      "title": "Squishy Birthday Invite Reveal",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "3-squad-opening-pinterest.mp4",
+      "listing_id": "4578113745",
+      "title": "Squishy Squad Birthday Invite",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "4-blue-boy-dumpling-invite-pinterest.mp4",
+      "listing_id": "4610182973",
+      "title": "The invite they'll open again and again",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "5-squad-best-day-ever-pinterest.mp4",
+      "listing_id": "4578113745",
+      "title": "Tired of plain invites?",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "6-blue-boy-opening-pinterest.mp4",
+      "listing_id": "4610182973",
+      "title": "Make the invite part of the party",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "7-squad-their-faces-pinterest.mp4",
+      "listing_id": "4578113745",
+      "title": "Their faces when this invite talks",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "8-party-butter-waves-pinterest.mp4",
+      "listing_id": "4576488825",
+      "title": "Their face when Butter waves hello",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "9-blue-boy-pov-pinterest.mp4",
+      "listing_id": "4610182973",
+      "title": "POV: your kid opens this invite",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "10-squad-face-every-kid-pinterest.mp4",
+      "listing_id": "4578113745",
+      "title": "The face every kid makes at this invite",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "11-party-pure-joy-pinterest.mp4",
+      "listing_id": "4576488825",
+      "title": "Pure joy when the invite comes alive",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "12-blue-boy-kids-replay-pinterest.mp4",
+      "listing_id": "4610182973",
+      "title": "Kids replay this invite all day",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "13-squad-squishy-fans-pinterest.mp4",
+      "listing_id": "4578113745",
+      "title": "Squishy fans will lose it over this",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    },
+    {
+      "file": "14-party-say-hi-pinterest.mp4",
+      "listing_id": "4576488825",
+      "title": "Their reaction when squishies say hi",
+      "folder": "Lumina Invites/2) Marketing/Claude Content Review/Shorts Pinterest Pins (Dec 4)",
+      "added": "2026-12-04",
+      "status": "waiting"
+    }
+  ]
 }
