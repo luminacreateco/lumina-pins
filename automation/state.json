@@ -130,7 +130,16 @@
     "4632405794": 1,
     "4627040114": 1,
     "4632406352": 1,
-    "4630334247": 1
+    "4630334247": 1,
+    "4630341984": 1,
+    "4634935012": 1,
+    "4632406798": 1,
+    "4634927113": 1,
+    "4630329863": 1,
+    "4634933944": 1,
+    "4630125068": 1,
+    "4634928689": 1,
+    "4630329075": 1
   },
   "used_images": {
     "8886237954": "4622461278",
@@ -168,18 +177,26 @@
     "9029808925": "4632405794",
     "8974497836": "4627040114",
     "8982003990": "4632406352",
-    "8974524488": "4630334247"
+    "8974524488": "4630334247",
+    "9018012268": "4630341984",
+    "9049269035": "4634935012",
+    "8982008908": "4632406798",
+    "9001418470": "4634927113",
+    "9065837075": "4630329863",
+    "9001443568": "4634933944",
+    "9016212801": "4630125068",
+    "9001433272": "4634928689",
+    "9018003292": "4630329075"
   },
   "new_queue": [
-    "4630341984",
-    "4630329863",
-    "4630329075",
-    "4630125068",
     "4630121984",
     "4629408579",
     "4629417402",
     "4629404755",
-    "4632406798"
+    "4634935012",
+    "4634933944",
+    "4634928689",
+    "4634927113"
   ],
   "known_listing_ids": [
     "4527817975",
@@ -347,16 +364,20 @@
     "4632399169",
     "4632398679",
     "4632398009",
-    "4632403312"
+    "4632403312",
+    "4634935012",
+    "4634933944",
+    "4634928689",
+    "4634927113"
   ],
-  "scheduled_through": "2026-12-14",
+  "scheduled_through": "2026-12-17",
   "slots_pt": [
     "08:00",
     "14:00",
     "19:00"
   ],
   "pending_csv": null,
-  "last_upload_run": "2026-12-07",
+  "last_upload_run": "2026-12-10",
   "last_shopping_check": "2026-12-10",
   "boards": [
     "Animated Video Invitations",
@@ -369,7 +390,7 @@
     "Neon Glow Party Ideas",
     "Kids Birthday Games"
   ],
-  "last_run_note": "2026-12-07: 7 new Blue Squishy Boy listings found (ages 5-8, mobile+5x7 and 5x7). Uploaded 12 pins Dec 11-14 (6 new blue squishy boy main photos alternating with MT 2nd/6th/7th main photos (owed) and pink glitter squishy 6/7/8 main photos). Pinterest said upload successful. new_queue: blue squishy boy 8th 5x7 4632406798 (new, no pin yet) + 5 glitter squishy (rainbow 5/6/7 mobile, pink 8 + 5 5x7) + 3 glitter with 1 pin. | 2026-12-03: 16 new Glitter Squishy girl listings found (pink + rainbow, ages 5-8, mobile+5x7 and 5x7). Uploaded 9 pins Dec 8-10 (5 new squishy main photos alternating with MT 3rd/4th/5th + gaming boy 5x7). Pinterest said upload successful. new_queue: MT 2nd mobile 4626515929, 6th 4627038238, 7th 4627040114 (main photo still owed) + 11 glitter squishy listings; alternate squishy with other themes. | 2026-12-04 (chat): 4 Nov 29 rainbow glitter 5x7 hook pins (pins/auto/squishy-glitter-dumplings-rainbow-N-5x7-pin.jpg) uploaded for Dec 11-14 at 11:00 AM PT (extra slot, outside the 3 auto slots); sc",
+  "last_run_note": "2026-12-10: 4 new Valentine squishy listings found (neon heart birthday 5x7 + mobile, neon glow Valentine party 5x7 + mobile). Uploaded 9 pins Dec 15-17 (4 Valentine main photos alternating with blue squishy boy 8 5x7, rainbow glitter 5/6/7 mobile, pink glitter 8 5x7 main photos). Pinterest said upload successful. new_queue: pink glitter 5 5x7 4630121984 (no pin yet), 3 rainbow glitter 5x7 with 1 pin, 4 Valentine squishy (1 pin each, scene photo still owed). | 2026-12-07: 7 new Blue Squishy Boy listings found (ages 5-8, mobile+5x7 and 5x7). Uploaded 12 pins Dec 11-14 (6 new blue squishy boy main photos alternating with MT 2nd/6th/7th main photos (owed) and pink glitter squishy 6/7/8 main photos). Pinterest said upload successful. new_queue: blue squishy boy 8th 5x7 4632406798 (new, no pin yet) + 5 glitter squishy (rainbow 5/6/7 mobile, pink 8 + 5 5x7) + 3 glitter with 1 pin. | 2026-12-03: 16 new Glitter Squishy girl listings found (pink + rainbow, ages 5-8, mobile+5x7 and 5x7). Uploaded 9 pins Dec 8-10 (5 new squishy main photos alternating with MT 3rd/4th/5th + gaming boy 5x7). Pinterest said upload successful. new_queue: MT 2nd mobile 4626515929, 6th 4627038238, 7th 4627040114 (main photo still owed) + 11 glitter squishy listings; alternate squishy with other themes. | 2026-12-04 (chat): 4 Nov 29 rainbow glitter 5x7 hook pins (pins/auto/squishy-glitter-dumplings-rainbow-N-5x7-pin.jpg) uploaded for Dec 11-14 at 11:00 AM PT (extra slot, outside the 3 auto slots); sc",
   "health_flags_reported": [
     "1095289571913303509",
     "1095289571909083118",
