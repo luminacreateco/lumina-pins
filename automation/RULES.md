@@ -30,6 +30,13 @@ Be quiet: only message him if something fails or needs him.
    JSON-LD Product "image" list; space requests ~1 s apart, Etsy rate-limits with 429). Use photos in this order,
    skipping any image id already in used_images: first photo, then the last 4 (scenes, balloons, 5x7 solo).
    Skip the middle text slides (how it works, what you can edit, closing note). Use il_fullxfull URLs.
+   Look-alike sets (owner's rule, Dec 11 2026): listings that are the same design in different ages or formats
+   (e.g. blue squishy boy 5/6/7/8, glitter squishy 5-8, Monster Truck 2nd-7th, mobile vs 5x7) must not all get the
+   same kind of photo. Rotate photo types across the set so no two pins from one set use the same type: e.g. age 5
+   main photo, age 6 balloon/party scene, age 7 5x7 solo, age 8 phone mockup, then repeat. Before picking, check which
+   photo types the set's earlier pins used (used_images + pin slugs) and pick a type the set hasn't used most recently.
+   This overrides "first photo first" for these sets; a brand-new one-off listing still starts with its main photo.
+   Name the slug after the type (…-main, …-scene, …-5x7solo, …-phone) so later runs can see what was used.
    Sibling listings (owner's rule, Dec 10 2026): most designs have a "5x7 Printable" listing and a "Mobile Text + 5x7"
    listing that share the same first photo under different image ids, so used_images doesn't catch them, and Pinterest
    rejects the second pin as "Duplicate Pin image". So for a Mobile + 5x7 listing never use the first photo if its 5x7
