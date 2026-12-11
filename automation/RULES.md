@@ -30,6 +30,12 @@ Be quiet: only message him if something fails or needs him.
    JSON-LD Product "image" list; space requests ~1 s apart, Etsy rate-limits with 429). Use photos in this order,
    skipping any image id already in used_images: first photo, then the last 4 (scenes, balloons, 5x7 solo).
    Skip the middle text slides (how it works, what you can edit, closing note). Use il_fullxfull URLs.
+   Sibling listings (owner's rule, Dec 10 2026): most designs have a "5x7 Printable" listing and a "Mobile Text + 5x7"
+   listing that share the same first photo under different image ids, so used_images doesn't catch them, and Pinterest
+   rejects the second pin as "Duplicate Pin image". So for a Mobile + 5x7 listing never use the first photo if its 5x7
+   sibling (same design/color/age) has already been pinned or is in this run; use its phone/text mockup instead (or
+   another scene). Before uploading, md5-compare the new pins/auto JPGs against each other and against existing ones,
+   and swap the photo for any match.
 
 ## Copy rules (the owner's)
 - Title <= 100 chars, plain searched words: e.g. "Monster Truck Birthday Invitation for Boys, Red Party Invite, 5x7 Printable".
