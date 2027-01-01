@@ -463,7 +463,7 @@
   ],
   "pending_csv": null,
   "last_upload_run": "2026-12-31",
-  "last_shopping_check": "2026-12-31T16:25Z",
+  "last_shopping_check": "2027-01-01T00:55Z",
   "boards": [
     "Animated Video Invitations",
     "Squishy Birthday Party Ideas",
@@ -517,6 +517,7 @@
     "1095289571906011619",
     "1095289571915539663",
     "1095289571915466079",
-    "1095289571915615140"
+    "1095289571915615140",
+    "missing-scheduled:lumina-pins-auto-UPLOADED-2027-01-05-2027-01-07.csv:2027-01-05T22:00 (4612615348 Winter Onederland navy 5x7 scene)"
   ]
 }
